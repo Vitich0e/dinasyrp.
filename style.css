@@ -1,0 +1,97 @@
+/* 1. Общие настройки темы */
+:root {
+    --main-green: #00ff66;
+    --dark-bg: #0a0a0a;
+    --card-bg: rgba(255, 255, 255, 0.03);
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth; /* Плавный скролл к секциям */
+}
+
+/* 2. Кастомный скроллбар в стиле Dinasy */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #000;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--main-green);
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--main-green);
+}
+
+/* 3. Эффект свечения (Glow) для текста и кнопок */
+.glow-text {
+    text-shadow: 0 0 15px rgba(0, 255, 102, 0.7);
+}
+
+.glow-filter {
+    filter: drop-shadow(0 0 10px rgba(0, 255, 102, 0.4));
+}
+
+/* 4. Стеклянные карточки (Glassmorphism) */
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: var(--main-green);
+    box-shadow: 0 0 20px rgba(0, 255, 102, 0.15);
+    transform: translateY(-5px);
+}
+
+/* 5. Анимация для кнопок */
+.btn-main {
+    background: var(--main-green);
+    color: #000;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-main:hover {
+    box-shadow: 0 0 30px rgba(0, 255, 102, 0.6);
+    transform: scale(1.05);
+}
+
+/* 6. Анимация появления контента при загрузке */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* 7. Видео-фон адаптивность */
+.video-background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -100;
+    transform: translate(-50%, -50%);
+    opacity: 0.4;
+}

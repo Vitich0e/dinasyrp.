@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinasy RP | KRMP на RageMP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Специальный класс для сохранения стиля текста логотипа */
+        .logo-text-part { font-family: 'Inter', sans-serif; font-weight: 700; }
+    </style>
+</head>
+<body class="bg-[#0a0a0a] text-white font-['Manrope']">
+
+    <div class="fixed inset-0 z-[-1] overflow-hidden opacity-40">
+        <video autoplay muted loop playsinline class="w-full h-full object-cover">
+            <source src="bg_video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <header class="p-5 sticky top-0 z-50 bg-black/80 backdrop-blur-lg border-b border-[#00ff66]/10">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            
+            <div class="flex items-center gap-3">
+                <div class="relative w-12 h-12 flex items-center justify-center">
+                    <div class="absolute inset-0 bg-[#00ff66] blur-xl opacity-80 rounded-full"></div>
+                    <div class="relative w-10 h-10 bg-[#00ff66] rotate-45 flex items-center justify-center border-4 border-white">
+                        <span class="text-black font-extrabold -rotate-45 text-2xl tracking-tighter logo-text-part">D</span>
+                    </div>
+                </div>
+                <div class="text-3xl font-black uppercase tracking-wider flex items-center">
+                    <span class="text-white logo-text-part">DINASY</span>
+                    <span class="text-[#00ff66] logo-text-part">RP</span>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex gap-10 font-bold uppercase text-[11px] tracking-[0.2em]">
+                <a href="#" class="hover:text-[#00ff66] transition">Главная</a>
+                <a href="#about" class="hover:text-[#00ff66] transition">О проекте</a>
+                <a href="#garage" class="hover:text-[#00ff66] transition">Гараж</a>
+                <a href="#" class="hover:text-[#00ff66] transition">Форум</a>
+            </nav>
+
+            <button onclick="toggleModal()" class="btn-main px-8 py-2 rounded-full text-sm font-extrabold uppercase tracking-wider">Войти</button>
+        </div>
+    </header>
+
+    <section class="min-h-[90vh] flex flex-col justify-center items-center text-center px-4">
+        <div class="reveal">
+            <div class="inline-block px-4 py-1 border border-[#00ff66]/30 rounded-full text-[#00ff66] text-xs font-bold mb-6 uppercase tracking-widest bg-[#00ff66]/5">
+                Новая эра КРМП на RageMP
+            </div>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 uppercase italic tracking-tighter leading-tight">
+                РОССИЯ <br> <span class="text-[#00ff66] glow-text">В ТВОЕМ ПК</span>
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-12 font-medium">
+                Своя уникальная карта, знакомые улицы и атмосфера родного города. 
+                Построй свою криминальную империю или стань на стражу закона.
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-6">
+                <button class="btn-main px-14 py-5 rounded-2xl text-xl font-black">НАЧАТЬ ИГРАТЬ</button>
+                <div class="glass-card px-8 py-5 flex items-center gap-4 border-r-4 border-[#00ff66]">
+                    <span class="text-2xl font-black font-['Orbitron']" id="online">642</span>
+                    <span class="text-[10px] text-gray-500 uppercase font-bold text-left leading-none">Игроков<br>онлайн</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="max-w-7xl mx-auto py-32 px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h2 class="text-5xl font-black mb-8 uppercase italic leading-none">Настоящая <br><span class="text-[#00ff66]">Атмосфера</span></h2>
+                <div class="space-y-6 text-gray-400 text-lg">
+                    <p>Мы — уникальный <span class="text-white font-bold">КРМП проект на базе RageMP</span>. Это значит, что ты получишь графику и возможности GTA 5 на нашей собственной карте России.</p>
+                    <p>Проработанные до мелочей хрущевки, знакомые вывески магазинов, отечественный автопром и уникальные системы фракций.</p>
+                    <ul class="grid grid-cols-2 gap-4 text-sm font-bold text-white uppercase tracking-wider">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#00ff66]"></i> Своя карта</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#00ff66]"></i> Русские авто</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#00ff66]"></i> Стабильный FPS</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#00ff66]"></i> RolePlay режим</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="glass-card h-80 rounded-[40px] border-[#00ff66]/20 bg-[url('images/map_preview.jpg')] bg-cover bg-center">
+                </div>
+        </div>
+    </section>
+
+    <section id="garage" class="max-w-7xl mx-auto py-20 px-6">
+        <h2 class="text-4xl font-black mb-16 uppercase italic text-center">Твой <span class="text-[#00ff66]">Гараж</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group relative overflow-hidden rounded-3xl glass-card h-72 border-white/5">
+                <img src="images/cars/car1.jpg" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-70" onerror="this.src='https://via.placeholder.com/600x400/111/00ff66?text=ВАЗ+2107'">
+                <div class="absolute inset-0 bg-gradient-to-t from-black p-8 flex flex-col justify-end">
+                    <h4 class="text-2xl font-black uppercase italic">ВАЗ 2107</h4>
+                    <p class="text-[#00ff66] font-bold text-xs tracking-widest uppercase">Classic</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-3xl glass-card h-72 border-white/5">
+                <img src="images/cars/car2.jpg" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-70" onerror="this.src='https://via.placeholder.com/600x400/111/00ff66?text=LADA+PRIORA'">
+                <div class="absolute inset-0 bg-gradient-to-t from-black p-8 flex flex-col justify-end">
+                    <h4 class="text-2xl font-black uppercase italic">Lada Priora</h4>
+                    <p class="text-[#00ff66] font-bold text-xs tracking-widest uppercase">Bunker Style</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-3xl glass-card h-72 border-white/5">
+                <img src="images/cars/car3.jpg" class="w-full h-full object-cover transition duration-700 group-hover:scale-110 opacity-70" onerror="this.src='https://via.placeholder.com/600x400/111/00ff66?text=BMW+M5+E60'">
+                <div class="absolute inset-0 bg-gradient-to-t from-black p-8 flex flex-col justify-end">
+                    <h4 class="text-2xl font-black uppercase italic">BMW M5 E60</h4>
+                    <p class="text-[#00ff66] font-bold text-xs tracking-widest uppercase">Legend</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-3xl glass-card h-72 border-white/5 text-center flex flex-col justify-center items-center">
+                <i class="fa-solid fa-plus text-4xl text-[#00ff66]/30 mb-4"></i>
+                <span class="text-gray-600 font-bold uppercase tracking-widest text-xs">Свободное место</span>
+            </div>
+            <div class="group relative overflow-hidden rounded-3xl glass-card h-72 border-white/5 text-center flex flex-col justify-center items-center">
+                <i class="fa-solid fa-plus text-4xl text-[#00ff66]/30 mb-4"></i>
+                <span class="text-gray-600 font-bold uppercase tracking-widest text-xs">Свободное место</span>
+            </div>
+            <div class="group relative overflow-hidden rounded-3xl glass-card h-72 border-white/5 text-center flex flex-col justify-center items-center">
+                <i class="fa-solid fa-plus text-4xl text-[#00ff66]/30 mb-4"></i>
+                <span class="text-gray-600 font-bold uppercase tracking-widest text-xs">Свободное место</span>
+            </div>
+        </div>
+    </section>
+
+    <div id="authModal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-black/90 backdrop-blur-md" onclick="toggleModal()"></div>
+        <div class="glass-card w-full max-w-md p-10 relative z-10 border-[#00ff66]/30">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-black uppercase italic">Вход в <span class="text-[#00ff66]">аккаунт</span></h2>
+                <p class="text-gray-500 text-sm mt-2">Введите данные вашего персонажа</p>
+            </div>
+            <form id="loginForm" class="space-y-5">
+                <div>
+                    <input type="text" id="username" placeholder="Логин (Никнейм)" class="w-full bg-white/5 border border-white/10 p-4 rounded-2xl focus:border-[#00ff66] outline-none transition placeholder:text-gray-600 font-bold text-sm" required>
+                </div>
+                <div>
+                    <input type="password" id="password" placeholder="Пароль" class="w-full bg-white/5 border border-white/10 p-4 rounded-2xl focus:border-[#00ff66] outline-none transition placeholder:text-gray-600 font-bold text-sm" required>
+                </div>
+                <div class="flex justify-between items-center text-xs px-2">
+                    <label class="flex items-center gap-2 cursor-pointer text-gray-400"><input type="checkbox" class="accent-[#00ff66]"> Запомнить</label>
+                    <a href="#" class="text-[#00ff66] hover:underline">Забыли пароль?</a>
+                </div>
+                <button type="submit" class="btn-main w-full py-5 rounded-2xl font-black text-lg uppercase tracking-wider mt-4">Авторизоваться</button>
+            </form>
+            <p class="mt-8 text-center text-gray-500 text-xs font-bold uppercase tracking-widest">Нет аккаунта? <a href="#" class="text-[#00ff66] hover:underline">Создать сейчас</a></p>
+        </div>
+    </div>
+
+    <footer class="border-t border-white/5 py-16 bg-black">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">
+            <div class="col-span-2 flex flex-col items-center md:items-start">
+                
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="relative w-12 h-12 flex items-center justify-center">
+                        <div class="absolute inset-0 bg-[#00ff66] blur-xl opacity-80 rounded-full"></div>
+                        <div class="relative w-10 h-10 bg-[#00ff66] rotate-45 flex items-center justify-center border-4 border-white">
+                            <span class="text-black font-extrabold -rotate-45 text-2xl tracking-tighter logo-text-part">D</span>
+                        </div>
+                    </div>
+                    <div class="text-3xl font-black uppercase tracking-wider flex items-center">
+                        <span class="text-white logo-text-part">DINASY</span>
+                        <span class="text-[#00ff66] logo-text-part">RP</span>
+                    </div>
+                </div>
+
+                <p class="text-gray-500 max-w-sm">Dinasy RP — это не просто сервер, это площадка для твоих историй в мире Криминальной России на RageMP.</p>
+            </div>
+            <div>
+                <h5 class="font-bold uppercase mb-6 text-[#00ff66]">Сообщество</h5>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">Discord</a></li>
+                    <li><a href="#" class="hover:text-white transition">Telegram</a></li>
+                    <li><a href="#" class="hover:text-white transition">VKontakte</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold uppercase mb-6 text-[#00ff66]">Информация</h5>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">Правила</a></li>
+                    <li><a href="#" class="hover:text-white transition">Поддержка</a></li>
+                    <li><a href="#" class="hover:text-white transition">Оферта</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleModal() {
+            document.getElementById('authModal').classList.toggle('hidden');
+        }
+
+        // Логика отправки формы
+        document.getElementById('loginForm').onsubmit = function(e) {
+            e.preventDefault();
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+            console.log("Попытка входа:", user, pass);
+            alert("Система авторизации будет подключена к БД при установке на сервер!");
+        };
+
+        setInterval(() => {
+            const online = document.getElementById('online');
+            online.innerText = parseInt(online.innerText) + (Math.floor(Math.random() * 5) - 2);
+        }, 3000);
+    </script>
+</body>
+</html>
